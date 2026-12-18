@@ -275,6 +275,24 @@
   animation: lp-mock-travel-kf 10s ease-in-out infinite;
 }
 
+/* Pipeline board: slim, always-visible scrollbar so the horizontal scroll
+   is discoverable on narrow screens (responsive audit 18-dic-2026, D1). */
+.lp-pipeline-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(0, 212, 255, 0.35) rgba(255, 255, 255, 0.05);
+}
+.lp-pipeline-scroll::-webkit-scrollbar {
+  height: 6px;
+}
+.lp-pipeline-scroll::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 999px;
+}
+.lp-pipeline-scroll::-webkit-scrollbar-thumb {
+  background: rgba(0, 212, 255, 0.35);
+  border-radius: 999px;
+}
+
 @keyframes lp-mock-pulse-kf {
   0%, 100% { box-shadow: 0 0 0 0 rgba(0, 212, 255, 0.35); }
   50% { box-shadow: 0 0 0 8px rgba(0, 212, 255, 0); }

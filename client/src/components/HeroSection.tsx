@@ -70,9 +70,12 @@ export default function HeroSection() {
         <div className="absolute inset-0 bg-gradient-to-t from-[#050B18] via-transparent to-[#050B18]/60" />
       </div>
 
-      <div className="container mx-auto px-4 lg:px-8 relative z-10 pt-28 pb-20 text-center">
-        {/* Brand lockup — official slogan under the logo */}
-        <div className="flex flex-col items-center mb-8">
+      <div className="container mx-auto px-4 lg:px-8 relative z-10 pt-24 sm:pt-28 pb-20 text-center">
+        {/* Brand lockup — official slogan under the logo. Mobile spacing
+            above the programs link is tightened (pt/mb) so at first paint
+            the link clears the fixed KEEN chat button floating at the
+            bottom-right corner (responsive audit 18-dic-2026, defect D3). */}
+        <div className="flex flex-col items-center mb-4 sm:mb-8">
           <img
             src="/logo-full.png"
             alt="LeadPrime"
@@ -89,7 +92,7 @@ export default function HeroSection() {
         </div>
 
         <h1
-          className="text-4xl md:text-6xl font-black text-white leading-[1.08] mb-6 max-w-5xl mx-auto text-balance"
+          className="text-4xl md:text-6xl font-black text-white leading-[1.08] mb-4 sm:mb-6 max-w-5xl mx-auto text-balance"
           style={{ fontFamily: "'Space Grotesk', sans-serif" }}
         >
           {t.headline.before}{" "}
@@ -98,14 +101,14 @@ export default function HeroSection() {
         </h1>
 
         <p
-          className="text-base md:text-lg text-white/70 max-w-2xl mx-auto mb-10 leading-relaxed"
+          className="text-base md:text-lg text-white/70 max-w-2xl mx-auto mb-6 sm:mb-10 leading-relaxed"
           style={{ fontFamily: "'Inter', sans-serif" }}
         >
           {t.subhead}
         </p>
 
         {/* CTAs */}
-        <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-6">
+        <div className="flex flex-col sm:flex-row items-center justify-center gap-4 mb-4 sm:mb-6">
           <a
             href={appLink("hero", "signup")}
             target="_blank"

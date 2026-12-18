@@ -130,9 +130,11 @@ export default function Navbar() {
   return (
     <nav
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-        scrolled
-          ? "bg-[#050B18]/95 backdrop-blur-md border-b border-[#00D4FF]/10 shadow-lg"
-          : "bg-transparent"
+        mobileOpen
+          ? "bg-[#050B18] border-b border-[#00D4FF]/10 shadow-lg"
+          : scrolled
+            ? "bg-[#050B18]/95 backdrop-blur-md border-b border-[#00D4FF]/10 shadow-lg"
+            : "bg-transparent"
       }`}
     >
       <div className="container mx-auto px-4 lg:px-8">
@@ -224,9 +226,12 @@ export default function Navbar() {
           </div>
         </div>
 
-        {/* Mobile Menu */}
+        {/* Mobile Menu — panel and bar go FULLY opaque while open: the old
+            /95 panel let the hero text bleed through and wrecked legibility
+            (responsive audit 18-dic-2026, defect D2; chyrris.com's menu was
+            already opaque). */}
         {mobileOpen && (
-          <div className="lg:hidden py-4 border-t border-[#00D4FF]/10 bg-[#050B18]/95">
+          <div className="lg:hidden py-4 border-t border-[#00D4FF]/10 bg-[#050B18]">
             <div className="flex flex-col gap-4">
               {t.items.map(item => (
                 <button

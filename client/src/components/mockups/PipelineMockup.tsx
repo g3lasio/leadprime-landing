@@ -58,13 +58,21 @@ export default function PipelineMockup() {
         </span>
       </div>
 
-      <div className="relative">
-        <div className="grid grid-cols-5 gap-2 sm:min-w-[560px]">
+      {/* On narrow screens the 5-column board keeps its readable width and
+          scrolls horizontally INSIDE the card (window chrome stays fixed);
+          below 560px the columns squeezed and truncated every header and
+          card title (responsive audit 18-dic-2026, defect D1). */}
+      <div className="overflow-x-auto lp-pipeline-scroll pb-1">
+        <div className="relative min-w-[560px] lg:min-w-0">
+          <div className="grid grid-cols-5 gap-2">
           {t.stages.map((stage, si) => (
             <div key={stage.name} className="rounded-lg bg-white/[0.03] border border-white/[0.06] p-2">
-              <div className="flex items-center gap-1.5 mb-2">
-                <span className="w-1.5 h-1.5 rounded-full" style={{ background: STAGE_COLORS[si] }} />
-                <span className="text-[10px] font-bold text-white/60 uppercase tracking-wide truncate">
+              <div className="flex items-center gap-1.5 mb-2 min-h-[24px]">
+                <span className="w-1.5 h-1.5 shrink-0 rounded-full" style={{ background: STAGE_COLORS[si] }} />
+                {/* No truncate: the longest stage name ("Estimado enviado",
+                    105px) is wider than a 560px-board column (~77px), so it
+                    wraps to two lines instead of clipping (defect D1). */}
+                <span className="text-[10px] font-bold text-white/60 uppercase tracking-wide leading-tight">
                   {stage.name}
                 </span>
               </div>
@@ -84,11 +92,12 @@ export default function PipelineMockup() {
           ))}
         </div>
 
-        {/* The traveling card: New → Contacted → Estimate Sent, on loop */}
-        <div className="absolute top-8 left-0 w-[19%] lp-mock-travel pointer-events-none">
-          <div className="rounded-md border border-[#00D4FF]/50 bg-[#0D2237] p-2 shadow-lg shadow-[#00D4FF]/10">
-            <p className="text-[10.5px] font-semibold text-white leading-tight">{t.traveling.title}</p>
-            <p className="text-[9.5px] text-[#00D4FF] mt-0.5">{t.traveling.meta}</p>
+          {/* The traveling card: New → Contacted → Estimate Sent, on loop */}
+          <div className="absolute top-8 left-0 w-[19%] lp-mock-travel pointer-events-none">
+            <div className="rounded-md border border-[#00D4FF]/50 bg-[#0D2237] p-2 shadow-lg shadow-[#00D4FF]/10">
+              <p className="text-[10.5px] font-semibold text-white leading-tight">{t.traveling.title}</p>
+              <p className="text-[9.5px] text-[#00D4FF] mt-0.5">{t.traveling.meta}</p>
+            </div>
           </div>
         </div>
       </div>
