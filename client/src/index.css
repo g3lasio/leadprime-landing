@@ -160,7 +160,7 @@
 
   /* LeadPrime brand utilities */
   .lp-text-gradient-cyan {
-    background: linear-gradient(135deg, #00D4FF, #0099CC);
+    background: linear-gradient(135deg, #33B1FF, #009FFE);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
@@ -174,17 +174,17 @@
   }
 
   .lp-btn-primary {
-    background: linear-gradient(135deg, #00D4FF, #0099CC);
-    color: #050B18;
+    background: linear-gradient(135deg, #00A7FE, #009FFE);
+    color: #FFFFFF;
     font-family: 'Space Grotesk', sans-serif;
     font-weight: 700;
     transition: all 0.2s ease;
-    box-shadow: 0 0 20px rgba(0, 212, 255, 0.3);
+    box-shadow: 0 0 20px rgba(0, 159, 254, 0.25);
   }
 
   .lp-btn-primary:hover {
     transform: translateY(-2px);
-    box-shadow: 0 0 30px rgba(0, 212, 255, 0.5);
+    box-shadow: 0 0 30px rgba(0, 159, 254, 0.4);
   }
 
   .lp-btn-amber {
@@ -208,7 +208,7 @@
   }
 
   .lp-border-cyan {
-    border: 1px solid rgba(0, 212, 255, 0.25);
+    border: 1px solid rgba(0, 159, 254, 0.25);
   }
 
   .lp-border-amber {
@@ -216,7 +216,7 @@
   }
 
   .lp-glow-cyan {
-    box-shadow: 0 0 30px rgba(0, 212, 255, 0.1);
+    box-shadow: 0 0 30px rgba(0, 159, 254, 0.1);
   }
 
   .lp-glow-amber {

@@ -59,7 +59,7 @@ export default function PipelineMockup() {
       </div>
 
       <div className="relative">
-        <div className="grid grid-cols-5 gap-2 min-w-[560px]">
+        <div className="grid grid-cols-5 gap-2 sm:min-w-[560px]">
           {t.stages.map((stage, si) => (
             <div key={stage.name} className="rounded-lg bg-white/[0.03] border border-white/[0.06] p-2">
               <div className="flex items-center gap-1.5 mb-2">
