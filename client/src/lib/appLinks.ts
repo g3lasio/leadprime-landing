@@ -17,12 +17,14 @@ export const LANDING_URL = "https://leadprimecrm.chyrris.com";
  * booking page of the "Chyrris Technologies" calendar resource in LeadPrime
  * (the contractor picks in person or Google Meet; it keeps gclid/utm_*).
  *
- * The slug is the account's real `contractor_settings.booking_slug`
- * (verified in production DB and against /api/b/<slug>/profile on
- * 18-dic-2026, ronda 2): the plain "chyrris-technologies" slug does not
- * exist and the app answered "This booking page was not found".
+ * The slug is the account's real `contractor_settings.booking_slug`.
+ * History: it was "chyrris-technologies-demo" (the plain slug did not
+ * exist; found in ronda 2, 18-dic-2026). On 18-dic-2026, with the owner's
+ * authorization, the account's slug was renamed in production to
+ * "chyrris-technologies" and this constant updated in the same operation;
+ * the new URL was verified live against /api/b/<slug>/profile.
  */
-export const DIAGNOSTIC_BOOKING_URL = `${APP_URL}/book/chyrris-technologies-demo`;
+export const DIAGNOSTIC_BOOKING_URL = `${APP_URL}/book/chyrris-technologies`;
 
 const ATTRIBUTION_KEY = "lp-attribution";
 
