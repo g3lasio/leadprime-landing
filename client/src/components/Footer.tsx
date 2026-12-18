@@ -59,7 +59,7 @@ const COPY = {
       },
     },
     slogan: "Tu socio de negocios inteligente.",
-    blurb: "El ARM con IA para contratistas, property management, inversionistas y childcare — en español y en inglés.",
+    blurb: "El ARM con IA para contratistas, administración de propiedades, inversionistas y childcare — en español y en inglés.",
     productTitle: "Producto",
     sections: [
       { label: "Funciones", id: "features" },
@@ -226,7 +226,16 @@ export default function Footer({ variant = "default" }: { variant?: "default" | 
 
           <div className="border-t border-white/10 mt-12 pt-6 text-center">
             <p className="text-xs text-white/50" style={{ fontFamily: "'Inter', sans-serif" }}>
-              © 2026 LeadPrime · Chyrris Technologies LLC. {t.rights}
+              © 2026 LeadPrime ·{" "}
+              <a
+                href="https://chyrris.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="font-semibold text-white/70 underline decoration-white/30 underline-offset-2 transition-colors hover:text-white hover:decoration-white"
+              >
+                Chyrris Technologies LLC
+              </a>
+              . {t.rights}
             </p>
           </div>
         </div>

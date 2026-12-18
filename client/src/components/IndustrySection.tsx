@@ -22,7 +22,7 @@ const COPY = {
       "Send professional estimates from your phone in minutes.",
       "Turn an approved estimate into an invoice with one tap.",
       "Get contracts signed on-site — no printer, no office.",
-      "KEEN follows up on every lead so none goes cold.",
+      "KEEN follows up on your leads — under the rules you set — so they don't go cold.",
       "Track your license, insurance, and W-9 so you never miss a renewal.",
       "Find government projects with GovPrime — pulls federal & state opportunities from SAM.gov, matched to your trade.",
       "Accept card and ACH payments — get paid on the spot.",
@@ -59,7 +59,7 @@ const COPY = {
       "Manda estimados profesionales desde tu teléfono en minutos.",
       "Convierte un estimado aprobado en factura con un toque.",
       "Firma contratos en la obra — sin impresora ni oficina.",
-      "KEEN da seguimiento a cada lead para que ninguno se enfríe.",
+      "KEEN da seguimiento a tus leads — con las reglas que tú defines — para que no se enfríen.",
       "Controla tu licencia, tu seguro y tu W-9 para que nunca se te pase una renovación.",
       "Encuentra proyectos de gobierno con GovPrime — trae oportunidades federales y estatales de SAM.gov, según tu oficio.",
       "Acepta pagos con tarjeta y ACH — cobra en el momento.",
@@ -70,7 +70,7 @@ const COPY = {
       cards: [
         {
           icon: "🏢",
-          name: "Property Management",
+          name: "Administración de propiedades",
           desc: "Los agentes responden a inquilinos y propietarios, agendan visitas y mantenimiento, mandan recordatorios y dan seguimiento hasta resolver — tú apruebas y cierras.",
         },
         {
