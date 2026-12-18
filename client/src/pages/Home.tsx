@@ -2,6 +2,8 @@ import { Redirect, useLocation } from "wouter";
 import Navbar from "@/components/Navbar";
 import HeroSection from "@/components/HeroSection";
 import HowItWorksSection from "@/components/HowItWorksSection";
+import PhilosophySection from "@/components/PhilosophySection";
+import RealFlowsSection from "@/components/RealFlowsSection";
 import FeaturesSection from "@/components/FeaturesSection";
 import NetworkSection from "@/components/NetworkSection";
 import IndustrySection from "@/components/IndustrySection";
@@ -47,6 +49,8 @@ export default function Home() {
         <main>
           <HeroSection />
           <HowItWorksSection />
+          <PhilosophySection />
+          <RealFlowsSection />
           <FeaturesSection />
           <NetworkSection />
           <IndustrySection />
