@@ -174,8 +174,8 @@ const features: Feature[] = [
   {
     title: { en: "Website Builder", es: "Creador de sitios web" },
     desc: {
-      en: "AI-generated website built from your CRM profile.",
-      es: "Sitio web generado con IA a partir de tu perfil en el CRM.",
+      en: "AI-generated website built from your LeadPrime profile.",
+      es: "Sitio web generado con IA a partir de tu perfil en LeadPrime.",
     },
     color: "#F59E0B",
     comingSoon: true,

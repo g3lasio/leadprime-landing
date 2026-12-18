@@ -1,48 +1,48 @@
 /**
- * Hero — contractors-only positioning (Sep 2026): official slogan under the
- * logo, approved EN/ES headline + subhead. Background is pure CSS
- * (Brief C: the CloudFront hero image was removed — better LCP, zero
- * external asset dependencies); the lockup reuses the navbar's logo file,
- * so it adds no request.
+ * Hero — ARM positioning (Dec 2026, owner's order): canonical headline
+ * "LeadPrime is not a CRM. It's an ARM" + EN/ES subhead for the four
+ * audiences. Background is pure CSS (Brief C: the CloudFront hero image
+ * was removed — better LCP, zero external asset dependencies); the
+ * lockup reuses the navbar's logo file, so it adds no request.
  */
 import { appLink } from "@/lib/appLinks";
 import { useLang } from "@/lib/i18n";
 
 const COPY = {
   en: {
-    slogan: "Your intelligent business partner.",
+    slogan: "Agent Relationship Management",
     headline: {
-      before: "The business partner that",
-      highlight: "runs your contracting business",
-      after: "— not just your leads.",
+      before: "LeadPrime is not a CRM. It's an",
+      highlight: "ARM",
+      after: "— agents work the relationship; you just close.",
     },
     subhead:
-      "Built by a contractor from Fairfield, California. Estimates, contracts, payments, and your license up to date — in English and Spanish.",
+      "AI agents follow up on every lead, book appointments, send estimates and contracts, and keep every relationship moving — while you run the business. For contractors, property managers, real estate investors, and childcare. In English and Spanish.",
     primaryCta: "Start free — $0 Pay-As-You-Go",
     secondaryCta: "See how it works",
     programsLink: "Talked to our team? See the Growth & Legacy programs →",
     stats: [
-      { value: "AI", label: "Intelligent Automation" },
+      { value: "24/7", label: "Agents working your relationships" },
       { value: "$0", label: "To Get Started" },
-      { value: "5+", label: "Integrations" },
+      { value: "EN·ES", label: "Fully bilingual" },
     ],
   },
   es: {
-    slogan: "Tu socio de negocios inteligente.",
+    slogan: "Agent Relationship Management",
     headline: {
-      before: "El socio que",
-      highlight: "lleva tu negocio de contratista",
-      after: "— no solo tus leads.",
+      before: "LeadPrime no es un CRM. Es un",
+      highlight: "ARM",
+      after: "— los agentes trabajan la relación; tú solo cierras.",
     },
     subhead:
-      "Hecho por un contratista de Fairfield, California. Estimados, contratos, cobros y tu licencia al día, en español.",
+      "Agentes de IA que dan seguimiento a cada lead, agendan citas, mandan estimados y contratos y mantienen cada relación avanzando — mientras tú llevas el negocio. Para contratistas, property management, inversionistas de bienes raíces y childcare. En español e inglés.",
     primaryCta: "Empieza gratis — $0 pago por uso",
     secondaryCta: "Mira cómo funciona",
     programsLink: "¿Hablaste con nuestro equipo? Ver programas Growth y Legacy →",
     stats: [
-      { value: "IA", label: "Automatización inteligente" },
+      { value: "24/7", label: "Agentes trabajando tus relaciones" },
       { value: "$0", label: "Para empezar" },
-      { value: "5+", label: "Integraciones" },
+      { value: "ES·EN", label: "Totalmente bilingüe" },
     ],
   },
 } as const;

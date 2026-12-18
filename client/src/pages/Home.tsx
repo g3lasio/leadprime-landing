@@ -7,6 +7,7 @@ import NetworkSection from "@/components/NetworkSection";
 import IndustrySection from "@/components/IndustrySection";
 import SuperCapabilitiesSection from "@/components/SuperCapabilitiesSection";
 import AIAgentSection from "@/components/AIAgentSection";
+import EcosystemSection from "@/components/EcosystemSection";
 import ComparisonSection from "@/components/ComparisonSection";
 import PricingSection from "@/components/PricingSection";
 import ProgramsSection from "@/components/ProgramsSection";
@@ -51,6 +52,7 @@ export default function Home() {
           <IndustrySection />
           <SuperCapabilitiesSection />
           <AIAgentSection />
+          <EcosystemSection />
           <ComparisonSection />
           <PricingSection />
           <ProgramsSection />

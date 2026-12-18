@@ -20,7 +20,7 @@ const copy = {
     eyebrow: "LEADPRIME SUPPORT",
     title: "Help for the business you run.",
     description:
-      "LeadPrime is the AI-powered CRM that brings leads, messages, estimates, contracts, and payments into one place. Built for contractors who want less administrative work and more time in the field.",
+      "LeadPrime is the AI-powered ARM that brings leads, messages, estimates, contracts, and payments into one place. Built for contractors who want less administrative work and more time in the field.",
     contactEyebrow: "CONTACT",
     contactTitle: "Get in touch",
     contactIntro: "Our support team assists customers in English and Spanish.",
@@ -45,7 +45,7 @@ const copy = {
     eyebrow: "SOPORTE LEADPRIME",
     title: "Ayuda para el negocio que manejas.",
     description:
-      "LeadPrime es el CRM impulsado por IA que reúne prospectos, mensajes, estimados, contratos y pagos en un solo lugar. Está diseñado para contratistas que quieren menos trabajo administrativo y más tiempo en campo.",
+      "LeadPrime es el ARM impulsado por IA que reúne prospectos, mensajes, estimados, contratos y pagos en un solo lugar. Está diseñado para contratistas que quieren menos trabajo administrativo y más tiempo en campo.",
     contactEyebrow: "CONTACTO",
     contactTitle: "Contáctanos",
     contactIntro: "Nuestro equipo de soporte atiende en inglés y español.",

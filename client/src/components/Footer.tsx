@@ -25,7 +25,7 @@ const COPY = {
       },
     },
     slogan: "Your intelligent business partner.",
-    blurb: "The AI-powered CRM for contractors — in English & Español.",
+    blurb: "The AI-powered ARM for contractors, property managers, investors, and childcare — in English & Español.",
     productTitle: "Product",
     sections: [
       { label: "Features", id: "features" },
@@ -59,7 +59,7 @@ const COPY = {
       },
     },
     slogan: "Tu socio de negocios inteligente.",
-    blurb: "El CRM con IA para contratistas — en español y en inglés.",
+    blurb: "El ARM con IA para contratistas, property management, inversionistas y childcare — en español y en inglés.",
     productTitle: "Producto",
     sections: [
       { label: "Funciones", id: "features" },

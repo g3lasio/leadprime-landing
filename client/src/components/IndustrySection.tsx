@@ -1,9 +1,10 @@
 /**
- * For Contractors — single audience (Gelasio, 22-Sep-2026): contractors only.
- * Property managers, investors, lenders, wholesalers, and realtors are no
- * longer marketed on the public site. Every benefit below is backed by
- * production today (Brief D2 copy). Keeps id="industry" so existing
- * #industry links still land here.
+ * Audiences — the contractor block stays the anchor (photos + benefits,
+ * Brief D2 copy), and the owner's order of Dec 17 2026 (ARM launch)
+ * reverses the Sep 2026 contractors-only decision: property management,
+ * real estate investors, and childcare are marketed again in the
+ * "also for" block below. Keeps id="industry" so existing #industry
+ * links still land here.
  */
 import { appLink } from "@/lib/appLinks";
 import { useLang } from "@/lib/i18n";
@@ -27,6 +28,26 @@ const COPY = {
       "Accept card and ACH payments — get paid on the spot.",
     ],
     cta: "Start free →",
+    also: {
+      title: "One ARM. Four kinds of business.",
+      cards: [
+        {
+          icon: "🏢",
+          name: "Property Management",
+          desc: "Agents answer renter and owner inquiries, schedule showings and maintenance visits, send reminders, and follow up until it's handled — you approve and close.",
+        },
+        {
+          icon: "🏠",
+          name: "Real Estate Investors",
+          desc: "Agents follow up with sellers and buyers, book your calls, and keep every deal moving while you're out finding the next one.",
+        },
+        {
+          icon: "🧸",
+          name: "Childcare",
+          desc: "Agents answer parent inquiries, book tours, send reminders, and keep enrollment follow-up on track — in English and Spanish. Powered by the same team behind Learning Tree.",
+        },
+      ],
+    },
   },
   es: {
     badge: "Para contratistas",
@@ -44,6 +65,26 @@ const COPY = {
       "Acepta pagos con tarjeta y ACH — cobra en el momento.",
     ],
     cta: "Empieza gratis →",
+    also: {
+      title: "Un ARM. Cuatro tipos de negocio.",
+      cards: [
+        {
+          icon: "🏢",
+          name: "Property Management",
+          desc: "Los agentes responden a inquilinos y propietarios, agendan visitas y mantenimiento, mandan recordatorios y dan seguimiento hasta resolver — tú apruebas y cierras.",
+        },
+        {
+          icon: "🏠",
+          name: "Inversionistas de bienes raíces",
+          desc: "Los agentes dan seguimiento a vendedores y compradores, agendan tus llamadas y mantienen cada trato avanzando mientras tú buscas el siguiente.",
+        },
+        {
+          icon: "🧸",
+          name: "Childcare",
+          desc: "Los agentes responden a los padres, agendan recorridos, mandan recordatorios y mantienen el seguimiento de inscripciones al día — en español e inglés. Del mismo equipo detrás de Learning Tree.",
+        },
+      ],
+    },
   },
 } as const;
 
@@ -139,6 +180,32 @@ export default function IndustrySection() {
           </div>
           <div className="overflow-x-auto">
             <PipelineMockup />
+          </div>
+        </div>
+
+        {/* Also for: property management, investors, childcare (owner order, Dec 17 2026) */}
+        <div className="mt-20">
+          <h3
+            className="text-2xl lg:text-3xl font-black text-white text-center mb-10"
+            style={{ fontFamily: "'Space Grotesk', sans-serif" }}
+          >
+            {t.also.title}
+          </h3>
+          <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 max-w-5xl mx-auto">
+            {t.also.cards.map(c => (
+              <div key={c.name} className="rounded-2xl border border-white/10 bg-[#050B18] p-6 text-left">
+                <span className="text-2xl" aria-hidden="true">{c.icon}</span>
+                <h4
+                  className="text-lg font-black text-white mt-3 mb-2"
+                  style={{ fontFamily: "'Space Grotesk', sans-serif" }}
+                >
+                  {c.name}
+                </h4>
+                <p className="text-sm text-white/70 leading-relaxed" style={{ fontFamily: "'Inter', sans-serif" }}>
+                  {c.desc}
+                </p>
+              </div>
+            ))}
           </div>
         </div>
       </div>

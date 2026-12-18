@@ -32,31 +32,32 @@ export const PAGE_META: Record<PagePath, PageMeta> = {
     path: "/",
     lang: "en",
     title:
-      "LeadPrime — The business partner that runs your contracting business",
+      "LeadPrime — Not a CRM. An ARM: agents work the relationship, you just close",
     description:
-      "Your intelligent business partner — built by a contractor from Fairfield, California. Estimates, contracts, payments, and your license up to date, in English & Spanish.",
+      "LeadPrime is not a CRM. It's an ARM — Agent Relationship Management. AI agents follow up on every lead, book appointments, and keep every relationship moving while you close. Estimates, contracts, payments, and licenses in one place — for contractors, property managers, real estate investors, and childcare. In English & Spanish.",
     ogImage: "/og-image.png?v=2",
     ogImageAlt:
-      "LeadPrime — Your intelligent business partner. Built for contractors.",
+      "LeadPrime — Not a CRM. An ARM. Agents work the relationship; you just close.",
     alternate: "/es",
     hasFaq: true,
   },
   "/es": {
     path: "/es",
     lang: "es",
-    title: "LeadPrime — El socio que lleva tu negocio de contratista",
+    title:
+      "LeadPrime — No es un CRM. Es un ARM: los agentes trabajan la relación, tú solo cierras",
     description:
-      "Tu socio de negocios inteligente — hecho por un contratista de Fairfield, California. Estimados, contratos, cobros y tu licencia al día, en español. Empieza gratis.",
+      "LeadPrime no es un CRM. Es un ARM — Agent Relationship Management. Agentes de IA dan seguimiento a cada lead, agendan citas y mantienen cada relación avanzando mientras tú cierras. Estimados, contratos, cobros y licencias en un solo lugar — para contratistas, property management, inversionistas de bienes raíces y childcare. En español e inglés.",
     ogImage: "/og-image-es.png",
     ogImageAlt:
-      "LeadPrime — Tu socio de negocios inteligente. Hecho para contratistas.",
+      "LeadPrime — No es un CRM. Es un ARM. Los agentes trabajan la relación; tú solo cierras.",
     alternate: "/",
     hasFaq: true,
   },
   "/programs": {
     path: "/programs",
     lang: "en",
-    title: "Growth & Legacy programs for contractors | LeadPrime",
+    title: "Growth & Legacy programs | LeadPrime ARM",
     description:
       "Growth ($650/mo): we build the machine, you run it. Legacy ($1,200/mo): we build it and run it with you. Both include LeadPrime Elite software. Book a free diagnostic.",
     ogImage: "/og-image.png?v=2",
@@ -68,7 +69,7 @@ export const PAGE_META: Record<PagePath, PageMeta> = {
   "/programas": {
     path: "/programas",
     lang: "es",
-    title: "Programas Growth y Legacy para contratistas | LeadPrime",
+    title: "Programas Growth y Legacy | LeadPrime ARM",
     description:
       "Growth ($650/mes): te construimos la máquina y tú la operas. Legacy ($1,200/mes): te la construimos y la operamos contigo. Ambos incluyen LeadPrime Elite. Agenda un diagnóstico gratis.",
     ogImage: "/og-image-es.png",

@@ -35,7 +35,7 @@ const COPY = {
       { tool: "Contract generation", instead: "Rocket Lawyer ~$39.99/mo · LawDepot ~$35/mo (reported)", lp: "Contract Builder — included" },
       { tool: "Government bid finder", instead: "Bid-search services & manual SAM.gov digging", lp: "GovPrime — included" },
       { tool: "License & compliance tracking", instead: "Spreadsheets or compliance services", lp: "Business Health Passport — included" },
-      { tool: "CRM + AI follow-up + payments", instead: "A CRM subscription + add-ons", lp: "LeadPrime core — from $0" },
+      { tool: "ARM + AI follow-up + payments", instead: "A separate CRM subscription + add-ons", lp: "LeadPrime core — from $0" },
     ],
     footnote:
       "Competitor pricing based on publicly reported figures, July 2026 (Jobber, ServiceTitan, DocuSign, Rocket Lawyer, LawDepot); ServiceTitan and some others do not publish official pricing, and plans vary. Feature availability varies by competitor plan. LeadPrime pricing reflects current published plans. All product names are trademarks of their respective owners; LeadPrime is not affiliated with any of them.",
@@ -62,7 +62,7 @@ const COPY = {
       { tool: "Generación de contratos", instead: "Rocket Lawyer ~$39.99/mes · LawDepot ~$35/mes (reportado)", lp: "Generador de contratos — incluido" },
       { tool: "Buscador de licitaciones de gobierno", instead: "Servicios de búsqueda de licitaciones y búsqueda manual en SAM.gov", lp: "GovPrime — incluido" },
       { tool: "Control de licencias y cumplimiento", instead: "Hojas de cálculo o servicios de cumplimiento", lp: "Business Health Passport — incluido" },
-      { tool: "CRM + seguimiento con IA + pagos", instead: "Una suscripción de CRM + complementos", lp: "LeadPrime core — desde $0" },
+      { tool: "ARM + seguimiento con IA + pagos", instead: "Una suscripción de CRM aparte + complementos", lp: "LeadPrime core — desde $0" },
     ],
     footnote:
       "Precios de la competencia basados en cifras reportadas públicamente, julio 2026 (Jobber, ServiceTitan, DocuSign, Rocket Lawyer, LawDepot); ServiceTitan y otros no publican precios oficiales, y los planes varían. Las funciones disponibles varían según el plan de cada competidor. Los precios de LeadPrime reflejan los planes publicados actualmente. Todos los nombres de productos son marcas de sus respectivos dueños; LeadPrime no está afiliado a ninguno de ellos.",
