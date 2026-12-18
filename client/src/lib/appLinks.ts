@@ -16,8 +16,13 @@ export const LANDING_URL = "https://leadprimecrm.chyrris.com";
  * Growth / Legacy primary CTA — "Agenda un diagnóstico gratis": the public
  * booking page of the "Chyrris Technologies" calendar resource in LeadPrime
  * (the contractor picks in person or Google Meet; it keeps gclid/utm_*).
+ *
+ * The slug is the account's real `contractor_settings.booking_slug`
+ * (verified in production DB and against /api/b/<slug>/profile on
+ * 18-dic-2026, ronda 2): the plain "chyrris-technologies" slug does not
+ * exist and the app answered "This booking page was not found".
  */
-export const DIAGNOSTIC_BOOKING_URL = `${APP_URL}/book/chyrris-technologies`;
+export const DIAGNOSTIC_BOOKING_URL = `${APP_URL}/book/chyrris-technologies-demo`;
 
 const ATTRIBUTION_KEY = "lp-attribution";
 
