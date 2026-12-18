@@ -48,14 +48,14 @@ export default function EventoPage() {
       {/* Nav mínima */}
       <nav className="border-b border-white/10">
         <div className="max-w-5xl mx-auto px-6 py-4 flex items-center justify-between">
-          <a href="/" className="font-bold tracking-tight text-white">
+          <a href="/es" className="font-bold tracking-tight text-white">
             LeadPrime{" "}
             <span className="text-[10px] align-middle px-1.5 py-0.5 rounded bg-cyan-500/15 text-cyan-300">
               NETWORK
             </span>
           </a>
           <a
-            href="/"
+            href="/es"
             className="text-sm text-white/60 hover:text-white transition-colors"
           >
             ← Volver al inicio
@@ -80,9 +80,11 @@ export default function EventoPage() {
       </header>
 
       <main className="max-w-5xl mx-auto px-6 pb-20">
-        {/* Próximo evento: taller virtual del 17 de octubre */}
+        {/* Taller virtual del 17 de octubre de 2026 — ya realizado (antes se
+            presentaba como «próximo evento» con registro abierto a un evento
+            pasado; auditoría de enlaces 18-dic-2026). */}
         <h2 className="text-sm font-bold uppercase tracking-widest text-white/40 mb-6">
-          Próximo evento
+          Evento realizado
         </h2>
         <article
           className="rounded-2xl overflow-hidden border mb-14"
@@ -111,11 +113,11 @@ export default function EventoPage() {
             </p>
             <p className="text-white/50 text-sm mt-3">{TALLER.whoIsItFor}</p>
             <a
-              href="/taller"
+              href="/eventos"
               className="inline-block mt-6 px-7 py-3.5 rounded-xl font-extrabold text-[#0a1628] hover:opacity-90 transition-opacity"
               style={{ backgroundColor: GOLD }}
             >
-              Apartar mi lugar gratis →
+              Ver próximos eventos →
             </a>
             <p className="text-xs text-white/35 mt-4">{TALLER.disclaimer}</p>
           </div>

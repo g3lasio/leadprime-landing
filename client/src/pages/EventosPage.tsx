@@ -120,13 +120,13 @@ export default function EventosPage() {
       {/* Nav mínima */}
       <nav className="border-b border-white/10">
         <div className="max-w-5xl mx-auto px-6 py-4 flex items-center justify-between">
-          <a href="/" className="font-bold tracking-tight text-white">
+          <a href="/es" className="font-bold tracking-tight text-white">
             LeadPrime{" "}
             <span className="text-[10px] align-middle px-1.5 py-0.5 rounded bg-cyan-500/15 text-cyan-300">
               NETWORK
             </span>
           </a>
-          <a href="/" className="text-sm text-white/60 hover:text-white transition-colors">
+          <a href="/es" className="text-sm text-white/60 hover:text-white transition-colors">
             Volver al inicio
           </a>
         </div>

@@ -10,6 +10,12 @@ import { TALLER } from "@shared/taller";
 const GOLD = "#D4AF37";
 
 export default function TallerPage() {
+  // El taller fue el 17-oct-2026: pasado el evento, el servidor rechaza el
+  // registro («El registro para este taller ya cerró»). Sin esta puerta el
+  // visitante llenaba todo el formulario y chocaba con ese error al enviar
+  // (auditoría de enlaces 18-dic-2026: CTA muerto). Cerrado el registro, la
+  // página lo dice de frente y ofrece destinos reales.
+  const registroCerrado = Date.now() >= new Date(TALLER.endIso).getTime();
   useEffect(() => {
     document.title = `Taller gratis por Zoom · ${TALLER.dateLabel} | LeadPrime`;
     const meta = document.querySelector('meta[name="description"]');
@@ -28,9 +34,15 @@ export default function TallerPage() {
             LeadPrime{" "}
             <span className="text-[10px] align-middle px-1.5 py-0.5 rounded bg-cyan-500/15 text-cyan-300">EN VIVO</span>
           </a>
-          <a href="#registro" className="text-sm font-bold px-4 py-2 rounded-lg text-[#0a1628]" style={{ backgroundColor: GOLD }}>
-            Apartar mi lugar
-          </a>
+          {registroCerrado ? (
+            <a href="/eventos" className="text-sm font-bold px-4 py-2 rounded-lg text-[#0a1628]" style={{ backgroundColor: GOLD }}>
+              Ver eventos
+            </a>
+          ) : (
+            <a href="#registro" className="text-sm font-bold px-4 py-2 rounded-lg text-[#0a1628]" style={{ backgroundColor: GOLD }}>
+              Apartar mi lugar
+            </a>
+          )}
         </div>
       </nav>
 
@@ -85,9 +97,34 @@ export default function TallerPage() {
 
         <section id="registro" className="lg:sticky lg:top-6 self-start">
           <div className="rounded-2xl border border-white/10 bg-[#0A1222] p-6 md:p-7 shadow-2xl">
-            <h2 className="text-xl md:text-2xl font-extrabold">Aparte su lugar</h2>
-            <p className="text-white/55 text-sm mt-1 mb-5">Es gratis. La invitación con el enlace de Zoom le llega por correo y por mensaje de texto en segundos. Sin correo, llega por texto.</p>
-            <TallerForm mode="public" />
+            {registroCerrado ? (
+              <>
+                <h2 className="text-xl md:text-2xl font-extrabold">Este taller ya se realizó</h2>
+                <p className="text-white/55 text-sm mt-1 mb-5">
+                  Fue el {TALLER.dateLabel}. El registro está cerrado. Vea los próximos
+                  eventos o escríbanos y le avisamos del siguiente taller.
+                </p>
+                <a
+                  href="/eventos"
+                  className="block text-center px-6 py-3.5 rounded-xl font-extrabold text-[#0a1628] hover:opacity-90 transition-opacity"
+                  style={{ backgroundColor: GOLD }}
+                >
+                  Ver próximos eventos →
+                </a>
+                <a
+                  href={`mailto:${TALLER.contactEmail}`}
+                  className="block text-center mt-3 text-sm text-white/60 hover:text-white underline-offset-4 hover:underline"
+                >
+                  {TALLER.contactEmail}
+                </a>
+              </>
+            ) : (
+              <>
+                <h2 className="text-xl md:text-2xl font-extrabold">Aparte su lugar</h2>
+                <p className="text-white/55 text-sm mt-1 mb-5">Es gratis. La invitación con el enlace de Zoom le llega por correo y por mensaje de texto en segundos. Sin correo, llega por texto.</p>
+                <TallerForm mode="public" />
+              </>
+            )}
           </div>
         </section>
       </main>

@@ -257,6 +257,17 @@ export default function Navbar() {
               >
                 {t.getStarted}
               </a>
+              {/* Sign In existed only in the desktop bar — the mobile menu
+                  had no way back into the app for existing users
+                  (auditoría de enlaces 18-dic-2026). */}
+              <a
+                href={appLink("navbar", "signin")}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-center text-sm font-medium text-white/70 hover:text-white transition-colors py-1"
+              >
+                {t.signIn}
+              </a>
             </div>
           </div>
         )}
