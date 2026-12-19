@@ -19,7 +19,7 @@
  * como en todo el sistema. El registro cae en la MISMA tabla
  * única (legacy_prime_registros) vía la API de LeadPrime.
  */
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { trpc } from "@/lib/trpc";
 
 const GOLD = "#D4AF37";
@@ -52,6 +52,16 @@ const inputCls =
 const labelCls = "block text-sm font-semibold text-white/85 mb-1.5";
 
 export default function EventosPage() {
+  useEffect(() => {
+    document.title = "Eventos | LeadPrime — Comunidad de contratistas inversionistas";
+    document.documentElement.lang = "es";
+    document
+      .querySelector('meta[name="description"]')
+      ?.setAttribute(
+        "content",
+        "Eventos y desayunos privados de Legacy Prime para contratistas inversionistas: elige tu ciudad, aparta tu asiento y revisa el historial de la comunidad."
+      );
+  }, []);
   const { data, isLoading, error } = trpc.legacy.eventos.useQuery();
   const [ciudadEvento, setCiudadEvento] = useState<string>("");
   const [nombre, setNombre] = useState("");

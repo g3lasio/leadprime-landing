@@ -12,6 +12,7 @@
  * "LeadPrime · Chyrris Technologies".
  */
 
+import { useEffect } from "react";
 import { TALLER } from "@shared/taller";
 
 const GOLD = "#D4AF37";
@@ -43,6 +44,10 @@ const PAST_EVENTS: PastEvent[] = [
 ];
 
 export default function EventoPage() {
+  useEffect(() => {
+    document.title = "Eventos | LeadPrime Networking";
+    document.documentElement.lang = "es";
+  }, []);
   return (
     <div className="min-h-screen bg-[#050B18] text-white">
       {/* Nav mínima */}
@@ -109,7 +114,7 @@ export default function EventoPage() {
               <span>⏱ {TALLER.durationLabel}</span>
             </div>
             <p className="text-white/75 text-sm md:text-base leading-relaxed mt-5 max-w-3xl">
-              <strong className="text-white">{TALLER.hook.number}</strong> {TALLER.hook.text} El sábado le decimos qué le van a pedir, cómo dejar su contrato en regla y cómo cobrar el depósito con tarjeta antes de empezar.
+              <strong className="text-white">{TALLER.hook.number}</strong> {TALLER.hook.text} En el taller le decimos qué le van a pedir, cómo dejar su contrato en regla y cómo cobrar el depósito con tarjeta antes de empezar.
             </p>
             <p className="text-white/50 text-sm mt-3">{TALLER.whoIsItFor}</p>
             <a

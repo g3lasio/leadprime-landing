@@ -17,11 +17,11 @@ export default function TallerPage() {
   // página lo dice de frente y ofrece destinos reales.
   const registroCerrado = Date.now() >= new Date(TALLER.endIso).getTime();
   useEffect(() => {
-    document.title = `Taller gratis por Zoom · ${TALLER.dateLabel} | LeadPrime`;
+    document.title = "Taller gratis por Zoom | LeadPrime";
     const meta = document.querySelector('meta[name="description"]');
     meta?.setAttribute(
       "content",
-      `${TALLER.title}. ${TALLER.dateLabel}, ${TALLER.timeLabel}, ${TALLER.durationLabel}, por Zoom, en español. Gratis.`
+      `${TALLER.title}. Próxima fecha por anunciar. Por Zoom, en español. Gratis.`
     );
     document.documentElement.lang = "es";
   }, []);
@@ -54,8 +54,7 @@ export default function TallerPage() {
           {TALLER.title}
         </h1>
         <div className="flex flex-wrap gap-x-6 gap-y-2 mt-5 text-sm md:text-base text-white/70">
-          <span>📅 {TALLER.dateLabel}</span>
-          <span>🕗 {TALLER.timeLabel}</span>
+          <span>📅 Próxima fecha por anunciar</span>
           <span>⏱ {TALLER.durationLabel}</span>
           <span>💻 Por Zoom · en español · gratis</span>
         </div>
@@ -67,7 +66,7 @@ export default function TallerPage() {
             <p className="text-5xl md:text-6xl font-black tracking-tight">{TALLER.hook.number}</p>
             <p className="text-white/80 mt-3 leading-relaxed">{TALLER.hook.text}</p>
             <p className="text-white font-bold mt-4 leading-relaxed">
-              El sábado le decimos qué le van a pedir, cómo dejar su contrato en regla con las reglas de 2026 y cómo cobrar el depósito con tarjeta antes de empezar. En 40 minutos, sin rodeos.
+              En el taller le decimos qué le van a pedir, cómo dejar su contrato en regla con las reglas de 2026 y cómo cobrar el depósito con tarjeta antes de empezar. En 40 minutos, sin rodeos.
             </p>
           </div>
 
@@ -101,7 +100,7 @@ export default function TallerPage() {
               <>
                 <h2 className="text-xl md:text-2xl font-extrabold">Este taller ya se realizó</h2>
                 <p className="text-white/55 text-sm mt-1 mb-5">
-                  Fue el {TALLER.dateLabel}. El registro está cerrado. Vea los próximos
+                  El registro está cerrado. Vea los próximos
                   eventos o escríbanos y le avisamos del siguiente taller.
                 </p>
                 <a

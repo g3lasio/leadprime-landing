@@ -165,6 +165,13 @@ export default function SupportPage() {
   );
   useEffect(() => {
     document.documentElement.lang = language;
+    document.title =
+      language === "es"
+        ? "Soporte | LeadPrime — Ayuda para el negocio que manejas"
+        : "Support | LeadPrime — Help for the business you run";
+    document
+      .querySelector('meta[name="description"]')
+      ?.setAttribute("content", copy[language].description);
   }, [language]);
   const t = copy[language];
   const alternateLanguage: Language = language === "en" ? "es" : "en";

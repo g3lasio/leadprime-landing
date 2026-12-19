@@ -5,9 +5,10 @@
  * Production app         → https://leadprime.chyrris.com
  *
  * Every CTA carries UTMs (utm_source=landing, utm_medium=cta,
- * utm_campaign=<section>) plus an `auth` intent hint so signup and login
- * can be measured and routed separately. Query params are safe for the
- * app: unknown params are ignored by the SPA router.
+ * utm_campaign=<section>) so acquisition can be measured by section.
+ * Signup uses the app backend's canonical `/signup` route — the same URL
+ * its partner-referral system issues (`LEADPRIME_SIGNUP_URL`). The old
+ * `/?auth=signup` hint was ignored by the app and landed on login.
  */
 export const APP_URL = "https://leadprime.chyrris.com";
 export const LANDING_URL = "https://leadprimecrm.chyrris.com";
@@ -74,10 +75,13 @@ export function appLink(
   intent: "signup" | "signin" = "signup",
 ): string {
   const params = new URLSearchParams({
-    auth: intent,
     utm_source: "landing",
     utm_medium: "cta",
     utm_campaign: campaign,
   });
+  if (intent === "signup") {
+    return `${APP_URL}/signup?${params.toString()}`;
+  }
+  params.set("auth", "signin");
   return `${APP_URL}/?${params.toString()}`;
 }

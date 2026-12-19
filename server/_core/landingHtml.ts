@@ -44,6 +44,13 @@ function jsonLdScript(data: unknown): string {
 }
 
 function alternateLinks(meta: PageMeta): string {
+  if (!meta.alternate) {
+    // Spanish-only page: advertise only its own language version.
+    return [
+      `<link rel="alternate" hreflang="${meta.lang}" href="${absoluteUrl(meta.path)}" />`,
+      `<link rel="alternate" hreflang="x-default" href="${absoluteUrl(meta.path)}" />`,
+    ].join("\n    ");
+  }
   const other = PAGE_META[meta.alternate];
   const en = meta.lang === "en" ? meta : other;
   const es = meta.lang === "es" ? meta : other;
@@ -75,12 +82,21 @@ export function renderLandingHtml(template: string, meta: PageMeta): string {
   html = setMeta(html, "property", "og:image", ogImage);
   html = setMeta(html, "property", "og:image:alt", meta.ogImageAlt);
   html = setMeta(html, "property", "og:locale", OG_LOCALE[meta.lang]);
-  html = setMeta(
-    html,
-    "property",
-    "og:locale:alternate",
-    OG_LOCALE[PAGE_META[meta.alternate].lang]
-  );
+  if (meta.alternate) {
+    html = setMeta(
+      html,
+      "property",
+      "og:locale:alternate",
+      OG_LOCALE[PAGE_META[meta.alternate].lang]
+    );
+  } else {
+    // No other-language version exists: drop the alternate-locale tag
+    // instead of pointing crawlers at a version that does not exist.
+    html = html.replace(
+      /\s*<meta property="og:locale:alternate"[^>]*>/,
+      () => ""
+    );
+  }
   html = setMeta(html, "name", "twitter:title", meta.title);
   html = setMeta(html, "name", "twitter:description", meta.description);
   html = setMeta(html, "name", "twitter:image", ogImage);

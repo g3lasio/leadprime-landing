@@ -24,7 +24,7 @@ const COPY = {
         button: "Book a free diagnostic",
       },
     },
-    slogan: "Your intelligent business partner.",
+    slogan: "Not a CRM. An ARM — agents work the relationship; you just close.",
     blurb: "The AI-powered ARM for contractors, property managers, investors, and childcare — in English & Español.",
     productTitle: "Product",
     sections: [
@@ -58,7 +58,7 @@ const COPY = {
         button: "Agenda un diagnóstico gratis",
       },
     },
-    slogan: "Tu socio de negocios inteligente.",
+    slogan: "No es un CRM. Es un ARM — los agentes trabajan la relación; tú solo cierras.",
     blurb: "El ARM con IA para contratistas, administración de propiedades, inversionistas y childcare — en español y en inglés.",
     productTitle: "Producto",
     sections: [

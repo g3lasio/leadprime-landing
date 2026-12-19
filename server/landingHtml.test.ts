@@ -46,6 +46,28 @@ describe("renderLandingHtml", () => {
     expect(html).not.toContain("<!--lp:");
   });
 
+  it("serves /soporte with a Spanish head and the Spanish OG image", () => {
+    const html = renderLandingHtml(template, PAGE_META["/soporte"]);
+    expect(html).toContain('<html lang="es"');
+    expect(html).toContain(`<title>${PAGE_META["/soporte"].title}</title>`);
+    expect(html).toContain(
+      '<link rel="canonical" href="https://leadprimecrm.chyrris.com/soporte" />'
+    );
+    expect(html).toContain(
+      "https://leadprimecrm.chyrris.com/og-image-es.png?v=2"
+    );
+    expect(html).toContain('hreflang="en" href="https://leadprimecrm.chyrris.com/support"');
+  });
+
+  it("serves Spanish-only /eventos without inventing an English alternate", () => {
+    const html = renderLandingHtml(template, PAGE_META["/eventos"]);
+    expect(html).toContain('<html lang="es"');
+    expect(html).toContain(`<title>${PAGE_META["/eventos"].title}</title>`);
+    expect(html).toContain('hreflang="es" href="https://leadprimecrm.chyrris.com/eventos"');
+    expect(html).not.toContain('hreflang="en"');
+    expect(html).not.toContain("og:locale:alternate");
+  });
+
   it("renders every page with valid JSON-LD and no leftover placeholders", () => {
     for (const meta of Object.values(PAGE_META)) {
       const html = renderLandingHtml(template, meta);
@@ -63,6 +85,8 @@ describe("pageMetaFor", () => {
     expect(pageMetaFor("/ES/")?.path).toBe("/es");
     expect(pageMetaFor("/Programas")?.path).toBe("/programas");
     expect(pageMetaFor("/")?.path).toBe("/");
-    expect(pageMetaFor("/support")).toBeUndefined();
+    expect(pageMetaFor("/support")?.path).toBe("/support");
+    expect(pageMetaFor("/SOPORTE/")?.path).toBe("/soporte");
+    expect(pageMetaFor("/eventos")?.lang).toBe("es");
   });
 });
