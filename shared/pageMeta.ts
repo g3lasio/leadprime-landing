@@ -19,7 +19,8 @@ export type PagePath =
   | "/programas"
   | "/support"
   | "/soporte"
-  | "/eventos";
+  | "/eventos"
+  | "/taller";
 
 export type PageMeta = {
   path: PagePath;
@@ -118,6 +119,18 @@ export const PAGE_META: Record<PagePath, PageMeta> = {
     title: "Eventos | LeadPrime — Comunidad de contratistas inversionistas",
     description:
       "Eventos y desayunos privados de Legacy Prime para contratistas inversionistas: elige tu ciudad, aparta tu asiento y revisa el historial de la comunidad. Página en español.",
+    ogImage: "/og-image-es.png?v=2",
+    ogImageAlt:
+      "LeadPrime — No es un CRM. Es un ARM. Los agentes trabajan la relación; tú solo cierras.",
+    alternate: null,
+    hasFaq: false,
+  },
+  "/taller": {
+    path: "/taller",
+    lang: "es",
+    title: "Taller gratis por Zoom | LeadPrime",
+    description:
+      "Taller gratis por Zoom, en español, para contratistas: qué te van a pedir, cómo dejar tu contrato en regla y cómo cobrar el depósito con tarjeta antes de empezar. Próxima fecha por anunciar.",
     ogImage: "/og-image-es.png?v=2",
     ogImageAlt:
       "LeadPrime — No es un CRM. Es un ARM. Los agentes trabajan la relación; tú solo cierras.",
