@@ -34,6 +34,7 @@ type Copy = {
   kicker: string;
   period: string;
   eliteIncluded: string;
+  legacyNote: string;
   excludesTitle: string;
   primaryCta: string;
   secondaryCta: string;
@@ -55,6 +56,7 @@ const COPY: Record<"en" | "es", Copy> = {
     kicker: "Programa",
     period: "/mes",
     eliteIncluded: "Software LeadPrime Elite incluido ($249/mes de valor)",
+    legacyNote: "Solo por invitación o calificación — no se vende abierto.",
     excludesTitle: "No incluye",
     primaryCta: "Agenda un diagnóstico gratis",
     secondaryCta: "Ya hablé con el equipo",
@@ -129,6 +131,7 @@ const COPY: Record<"en" | "es", Copy> = {
     kicker: "Program",
     period: "/month",
     eliteIncluded: "LeadPrime Elite software included ($249/month value)",
+    legacyNote: "By invitation or qualification only — not sold openly.",
     excludesTitle: "Not included",
     primaryCta: "Book a free diagnostic",
     secondaryCta: "I already talked to the team",
@@ -312,6 +315,11 @@ export default function ProgramsSection({ standalone = false }: { standalone?: b
                   </span>
                   <span className="text-white/55 text-sm">{t.period}</span>
                 </div>
+                {program.id === "legacy" && (
+                  <p className="text-sm font-semibold -mt-3 mb-4" style={{ color: accent, fontFamily: "'Inter', sans-serif" }}>
+                    {t.legacyNote}
+                  </p>
+                )}
                 <p className="text-lg lg:text-xl font-bold text-white leading-snug" style={{ fontFamily: "'Space Grotesk', sans-serif" }}>
                   {program.tagline}
                 </p>
