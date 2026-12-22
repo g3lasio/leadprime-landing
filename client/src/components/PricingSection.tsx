@@ -37,11 +37,12 @@ const COPY = {
       {
         name: "Network Elite",
         price: "$249",
-        desc: "$300 in monthly credits, full B2B network access, a fence estimating suite, Ledger financial tools, and business financing access.",
+        desc: "$350 in monthly credits, full B2B network access, a fence estimating suite, Ledger financial tools, and business financing access.",
         cta: "Go Elite",
       },
     ],
     usage: "Every new account starts with $15 in welcome credits, on any plan. Usage (SMS, voice, email, AI actions) draws from your credit balance at published per-action rates.",
+    taxNote: "Prices in USD, plus any taxes required by law.",
     programsTeaser: "Want our team to build it with you? See the Growth & Legacy programs ↓",
   },
   es: {
@@ -66,11 +67,12 @@ const COPY = {
       {
         name: "Network Elite",
         price: "$249",
-        desc: "$300 en créditos cada mes, acceso completo a la red B2B, suite de estimados para cercas, herramientas financieras Ledger y acceso a financiamiento para tu negocio.",
+        desc: "$350 en créditos cada mes, acceso completo a la red B2B, suite de estimados para cercas, herramientas financieras Ledger y acceso a financiamiento para tu negocio.",
         cta: "Hazte Elite",
       },
     ],
     usage: "Toda cuenta nueva empieza con $15 en créditos de bienvenida, en cualquier plan. El uso (SMS, voz, email, acciones de IA) se descuenta de tu saldo de créditos según las tarifas publicadas por acción.",
+    taxNote: "Precios en USD, más los impuestos que por ley deban trasladarse.",
     programsTeaser: "¿Prefieres que nuestro equipo lo construya contigo? Ver programas Growth y Legacy ↓",
   },
 } as const;
@@ -157,6 +159,12 @@ export default function PricingSection() {
           style={{ fontFamily: "'Inter', sans-serif" }}
         >
           {t.usage}
+        </p>
+        <p
+          className="text-center text-xs text-white/40 mt-4 max-w-xl mx-auto"
+          style={{ fontFamily: "'Inter', sans-serif" }}
+        >
+          {t.taxNote}
         </p>
         <p className="text-center mt-6">
           <a

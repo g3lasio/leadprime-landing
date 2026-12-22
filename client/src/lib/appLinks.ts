@@ -64,10 +64,13 @@ export function diagnosticBookingLink(): string {
   return query ? `${DIAGNOSTIC_BOOKING_URL}?${query}` : DIAGNOSTIC_BOOKING_URL;
 }
 
-/** Programs secondary CTA — "Ya hablé con el equipo" (enrollment in the app). */
+/** Programs secondary CTA — "Ya hablé con el equipo" (enrollment in the app).
+ * Legacy is invitation/qualification only and its self-serve /join/legacy
+ * route is being retired, so its CTA points back to the programs
+ * (application/diagnostic) anchor on this landing instead. */
 export const PROGRAM_JOIN_URL = {
   growth: `${APP_URL}/join/growth`,
-  legacy: `${APP_URL}/join/legacy`,
+  legacy: `${LANDING_URL}/#programas`,
 } as const;
 
 export function appLink(
